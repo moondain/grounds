@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    background-color: #000;
+}
+
+.stopb {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.stopb > img:first-child {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.s1 {
+    position: absolute;
+    top: 8vh;
+    left: 42vw;
+    z-index: 20;
+    width: 16vw;
+    height: auto;
+}
+
+.s1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.s2-1 {
+    position: absolute;
+    top: 53vh;
+    left: 42vw;
+    z-index: 10;
+    width: 60vw;
+    height: auto;
+}
+
+.s2-2 {
+    position: absolute;
+    top: 53vh;
+    right: 56vw;
+    z-index: 10;
+    width: 60vw;
+    height: auto;
+}
+
+.i1 {
+    position: absolute;
+    bottom: 2vh;
+    right: 0vw;
+    z-index: 100;
+    width: 15vw;
+    height: auto;
+}

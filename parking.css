@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    background-color: #000;
+}
+
+.parkingb {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.parkingb > img:first-child {
+    display: block;
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+}
+
+.p1 {
+    position: absolute;
+    top: 35vh;
+    left: 35vw;
+    z-index: 10;
+    width: 27vw;
+    height: auto;
+}
+
+.p1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.p2 {
+    position: absolute;
+    top: 6vh;
+    left: 23vw;
+    z-index: 10;
+    width: 27vw;
+    height: auto;
+}
+
+.i1 {
+    position: absolute;
+    bottom: 2vh;
+    right: 0vw;
+    z-index: 100;
+    width: 15vw;
+    height: auto;
+}
